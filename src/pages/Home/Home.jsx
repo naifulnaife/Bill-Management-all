@@ -10,7 +10,7 @@ const Home = () => {
           <img src="https://upload.wikimedia.org/wikipedia/en/7/74/NESCO_logo.png" alt="NESCO" className="h-16 mx-auto" />
           <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/WASA_Logo_Bangladesh.png" alt="WASA" className="h-16 mx-auto" />
           <img src="https://upload.wikimedia.org/wikipedia/en/b/b4/Banglalion_logo.png" alt="Internet" className="h-16 mx-auto" />
-        </div> */}<Slider></Slider>
+        // </div> */}<Slider></Slider>
       </div>
     );
   };

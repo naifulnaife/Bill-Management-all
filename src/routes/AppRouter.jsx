@@ -11,6 +11,7 @@ import NotFound from "../pages/NotFound";
 import PrivateRoute from "../components/PrivateRoute";
 import AuthLayout from "../layouts/AuthLayout";
 
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -23,6 +24,13 @@ const router = createBrowserRouter([
         path: "/profile",
         element: <PrivateRoute><Profile /></PrivateRoute>,
       },
+      // {
+      //   path: "/blogs",
+        
+      //   loader:()=>fetch('/blogData.json'),
+      //   element: <PrivateRoute><Blog></Blog></PrivateRoute>,
+      //   // hydrateFallbackElement:<p className='text-center pt-50 text-5xl'>.....</p>
+      // },
       {
         path: "/update-profile",
         element: <PrivateRoute><UpdateProfile /></PrivateRoute>,

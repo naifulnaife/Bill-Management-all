@@ -6,7 +6,7 @@ import { Outlet } from 'react-router-dom';
 const AuthLayout = () => {
     return (
         <div className='bg-gray-200 min-h-screen'>
-            <header className='w-11/12 mx-auto py-4'>
+            <header className='mx-auto'>
                 <Navbar></Navbar>
             </header>
             <main className='w-11/12 mx-auto py-5'>
