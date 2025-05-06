@@ -17,8 +17,8 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     children: [
       { path: "/", element: <Home /> },
-      { path: "/bills", element: <Bills /> },
-      { path: "/bills/:id", element: <BillDetails /> },
+      { path: "/bills", element: <PrivateRoute><Bills /></PrivateRoute> },
+      { path: "/bills/:id", element: <PrivateRoute><BillDetails /></PrivateRoute> },
       {
         path: "/profile",
         element: <PrivateRoute><Profile /></PrivateRoute>,
