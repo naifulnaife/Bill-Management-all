@@ -1,28 +1,49 @@
-import { use } from "react";
+import { use, useState } from "react";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../provider/AuthProvider";
 
 const Register = () => {
 
-    const {createUser,setUser} = use(AuthContext);
+    const {createUser,setUser,updateUser} = use(AuthContext);
+    const [passError,setPassError] = useState("");
 
     const handleRegister=(e)=>{
+      
+
         e.preventDefault();
-        console.log(e.target);
+        //.log(e.target);
         const form = e.target;
         const name = form.name.value;
+        
         const photo = form.photo.value;
         const email = form.email.value;
         const password = form.password.value;
-        console.log(name,photo,email,password);
+
+        if(password.length <  6){
+          setPassError("Password must be at least 6 character");
+          return;
+        }
+        else{
+          setPassError("");
+        }
+
+
+       // console.log(name,photo,email,password);
         createUser(email,password)
         .then(result=>{
             const user = result.user;
             // console.log(user);
-            setUser(user);
+            updateUser({displayName: name, photoURL: photo}).then(()=>{
+              setUser({...user,displayName: name, photoURL: photo});
+            })
+            .catch((error)=>{
+              console.log(error);
+              setUser(user);
+            })
+            
         })
         .catch((error) => {
-            const errorCode = error.code;
+            // const errorCode = error.code;
             const errorMessage = error.message;
             alert(errorMessage)
         
@@ -40,6 +61,9 @@ const Register = () => {
               <label className="label">Name</label>
               <input name="name" type="text" className="input" placeholder="Name" required />
 
+              
+
+
               <label className="label">Photo URL</label>
               <input name="photo" type="Photo URL" className="input" placeholder="Name" required />
 
@@ -48,6 +72,8 @@ const Register = () => {
 
               <label className="label">Password</label>
               <input name="password" type="password" className="input" placeholder="Password" required/>
+
+              {passError && <p className="text-xs text-error">{passError}</p>}
 
               
               

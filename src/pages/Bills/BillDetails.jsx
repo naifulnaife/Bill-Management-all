@@ -9,12 +9,19 @@ const BillDetails = () => {
   const { balance, payBill, paidBills } = useAppContext();
 
   const [bill, setBill] = useState(null);
+  const [loading, setLoading] = useState(true); // loading state
 
   useEffect(() => {
-    const found = billData.find((b) => b.id === parseInt(id));
-    if (found) {
-      setBill(found);
-    }
+    setLoading(true); // Start loading
+    const timeout = setTimeout(() => {
+      const found = billData.find((b) => b.id === parseInt(id));
+      if (found) {
+        setBill(found);
+      }
+      setLoading(false); // Done loading
+    }, 500); // simulate a fetch delay
+
+    return () => clearTimeout(timeout); // cleanup
   }, [id]);
 
   const handlePay = () => {
@@ -26,7 +33,7 @@ const BillDetails = () => {
       return;
     }
 
-    const success = payBill(bill); // ✅ Pass the whole bill object
+    const success = payBill(bill);
     if (success) {
       alert("Payment Successful!");
       navigate("/bills");
@@ -35,7 +42,17 @@ const BillDetails = () => {
     }
   };
 
-  if (!bill) return <p>Loading bill...</p>;
+  if (loading) {
+    return (
+      <div className="flex justify-center items-center h-60">
+        <div className="animate-spin rounded-full h-10 w-10 border-t-4 border-blue-500 border-solid"></div>
+      </div>
+    );
+  }
+
+  if (!bill) {
+    return <p className="text-center text-red-600">Bill not found.</p>;
+  }
 
   return (
     <div className="max-w-4xl mx-auto mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 bg-white p-6 shadow rounded">
