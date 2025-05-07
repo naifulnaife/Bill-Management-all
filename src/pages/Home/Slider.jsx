@@ -6,7 +6,7 @@ import { Navigation } from 'swiper/modules';
 
 const Slider = () => {
   return (
-    <div className="w-full">
+    <div className="w-full bg-amber-200">
       <Swiper
         navigation={true}
         modules={[Navigation]}

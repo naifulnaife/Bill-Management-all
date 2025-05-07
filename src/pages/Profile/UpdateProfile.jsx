@@ -29,8 +29,10 @@ const UpdateProfile = () => {
   };
 
   return (
-    <div className="max-w-md mx-auto mt-10 p-6 border rounded shadow bg-white">
-      <h2 className="text-2xl font-semibold mb-4 text-center">Update Profile</h2>
+    <div className="p-5">
+
+<div className="max-w-md mx-auto mt-20 mb-10 p-6 lg:p-20 border rounded-xl shadow bg-white">
+      <h2 className="text-2xl font-semibold mb-4 text-center lg:text-4xl lg:mb-15">Update Profile</h2>
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label className="block mb-1 font-medium">Name</label>
@@ -53,11 +55,14 @@ const UpdateProfile = () => {
         </div>
         <button
           type="submit"
-          className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded w-full"
+          className="bg-blue-800 hover:bg-blue-600 text-white px-4 py-2 mt-5 rounded w-full"
         >
           Save Changes
         </button>
       </form>
+    </div>
+
+
     </div>
   );
 };

@@ -34,7 +34,7 @@ const Login = () => {
 
     return <div className="flex justify-center mt-20">
          
-    <div className="card bg-base-100 w-full max-w-sm py-4 shrink-0 shadow-2xl">
+    <div className="card bg-base-200 w-full max-w-sm py-4 shrink-0 shadow-2xl">
         <h1 className="font-bold text-2xl text-center">Login Your Account</h1>
       <form onSubmit={handleLogin} className="card-body">
         <fieldset className="fieldset">

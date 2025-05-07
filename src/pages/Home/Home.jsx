@@ -9,7 +9,7 @@ import Marquee from "../../components/Marquee";
 
 const Home = () => {
   return (
-    <div className="m-0 p-0">
+    <div className="mb-20">
       <div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-10 lg:px-30 lg:py-20">
         <div className="flex flex-col-reverse md:flex-col lg:flex-row justify-between items-center gap-8">
           {/* Text Content */}

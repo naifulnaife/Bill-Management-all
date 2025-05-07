@@ -45,7 +45,7 @@ const Register = () => {
 
   return (
     <div className="flex justify-center mt-20">
-      <div className="card bg-base-100 w-full max-w-sm py-4 shrink-0 shadow-2xl">
+      <div className="card bg-base-200 w-full max-w-sm py-4 shrink-0 shadow-2xl">
         <h1 className="font-bold text-2xl text-center">Register Your Account</h1>
         <form onSubmit={handleRegister} className="card-body">
           <fieldset className="fieldset">

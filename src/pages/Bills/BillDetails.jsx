@@ -9,19 +9,19 @@ const BillDetails = () => {
   const { balance, payBill, paidBills } = useAppContext();
 
   const [bill, setBill] = useState(null);
-  const [loading, setLoading] = useState(true); // loading state
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    setLoading(true); // Start loading
+    setLoading(true);
     const timeout = setTimeout(() => {
       const found = billData.find((b) => b.id === parseInt(id));
       if (found) {
         setBill(found);
       }
-      setLoading(false); // Done loading
-    }, 500); // simulate a fetch delay
+      setLoading(false);
+    }, 500);
 
-    return () => clearTimeout(timeout); // cleanup
+    return () => clearTimeout(timeout);
   }, [id]);
 
   const handlePay = () => {
@@ -70,7 +70,7 @@ const BillDetails = () => {
         ) : (
           <button
             onClick={handlePay}
-            className="mt-4 px-4 py-2 bg-green-600 text-white rounded"
+            className="mt-4 px-4 py-2 bg-blue-800 text-white rounded"
           >
             Pay Bill
           </button>
