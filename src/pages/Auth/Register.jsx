@@ -28,9 +28,9 @@ const Register = () => {
 
         updateUser({ displayName: name, photoURL: photo })
           .then(() => {
-            logOut(); // ✅ log out the user after registration
+            logOut();
             alert("Registration successful! Please log in.");
-            navigate("/auth/login"); // ✅ redirect to login
+            navigate("/auth/login");
           })
           .catch((error) => {
             console.error("Profile update error:", error);
