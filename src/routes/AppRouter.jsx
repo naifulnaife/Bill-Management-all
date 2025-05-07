@@ -32,7 +32,7 @@ const router = createBrowserRouter([
       //   // hydrateFallbackElement:<p className='text-center pt-50 text-5xl'>.....</p>
       // },
       {
-        path: "/update-profile",
+        path: "/profile/update",
         element: <PrivateRoute><UpdateProfile /></PrivateRoute>,
       },
       { path: "/login", element: <Login /> },

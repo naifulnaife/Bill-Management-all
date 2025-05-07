@@ -1,18 +1,31 @@
-import { useAppContext } from "../../context/AppContext";
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { AuthContext } from "../../provider/AuthProvider";
 
 const UpdateProfile = () => {
-  const { user, updateUserInfo } = useAppContext();
+  const { user, updateUser, setUser } = useContext(AuthContext);
   const navigate = useNavigate();
 
   const [name, setName] = useState(user?.displayName || "");
   const [photoURL, setPhotoURL] = useState(user?.photoURL || "");
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    updateUserInfo({ displayName: name, photoURL });
-    navigate("/profile");
+
+    try {
+      // Update Firebase Auth profile using context method
+      await updateUser({ displayName: name, photoURL });
+
+      // Immediately update the local state context to reflect the change
+      const updatedUser = { ...user, displayName: name, photoURL };
+      setUser(updatedUser);
+
+      alert("Profile updated successfully!");
+      navigate("/profile");
+    } catch (error) {
+      console.error("Update failed:", error);
+      alert("Failed to update profile. Please try again.");
+    }
   };
 
   return (
@@ -22,6 +35,7 @@ const UpdateProfile = () => {
         <div>
           <label className="block mb-1 font-medium">Name</label>
           <input
+            type="text"
             className="w-full border px-3 py-2 rounded"
             value={name}
             onChange={(e) => setName(e.target.value)}
@@ -31,6 +45,7 @@ const UpdateProfile = () => {
         <div>
           <label className="block mb-1 font-medium">Photo URL</label>
           <input
+            type="text"
             className="w-full border px-3 py-2 rounded"
             value={photoURL}
             onChange={(e) => setPhotoURL(e.target.value)}
@@ -38,9 +53,9 @@ const UpdateProfile = () => {
         </div>
         <button
           type="submit"
-          className="bg-green-600 text-white px-4 py-2 rounded w-full"
+          className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded w-full"
         >
-          Update Information
+          Save Changes
         </button>
       </form>
     </div>

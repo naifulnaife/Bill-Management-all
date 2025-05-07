@@ -25,12 +25,13 @@ const Navbar = () => {
           alt="logo"
           className="w-10 h-10"
         />
-        <Link to="/" className="text-xl font-bold text-blue-700">
+        <h1 className="text-xl font-bold text-blue-700">
           BillPay
-        </Link>
+        </h1>
       </div>
 
       <div className="flex gap-10 items-center">
+        <Link to="/">Home</Link>
         <Link to="/bills">Bills</Link>
         <Link to="/profile">My-Profile</Link>
       </div>

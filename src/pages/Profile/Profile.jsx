@@ -1,8 +1,9 @@
-import { useAppContext } from "../../context/AppContext";
+import { useContext } from "react";
+import { AuthContext } from "../../provider/AuthProvider";
 import { useNavigate } from "react-router-dom";
 
 const Profile = () => {
-  const { user, balance } = useAppContext();
+  const { user } = useContext(AuthContext);
   const navigate = useNavigate();
 
   if (!user) {
@@ -13,10 +14,8 @@ const Profile = () => {
     );
   }
 
-  // Fallback keys if user is from dummy data instead of Firebase
-  const name = user.displayName || user.name || "Unknown";
-  const email = user.email || "Not provided";
-  const photo = user.photoURL || user.avatar || "https://via.placeholder.com/100";
+  const name = user.displayName || "Unknown";
+  const photo = user.photoURL || "https://via.placeholder.com/100";
 
   return (
     <div className="max-w-md mx-auto mt-10 p-6 border rounded shadow bg-white">
@@ -25,14 +24,12 @@ const Profile = () => {
         <img
           src={photo}
           alt="Profile"
-          className="rounded-full w-24 h-24 object-cover"
+          className="rounded-full w-24 h-24 object-cover border-2 border-gray-300"
         />
-        <p><strong>Name:</strong> {name}</p>
-        <p><strong>Email:</strong> {email}</p>
-        <p><strong>Balance:</strong> {balance} BDT</p>
+        <p className="text-lg"><strong>Name:</strong> {name}</p>
         <button
           onClick={() => navigate("/profile/update")}
-          className="bg-blue-500 text-white px-4 py-2 mt-4 rounded"
+          className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 mt-4 rounded"
         >
           Update Info
         </button>

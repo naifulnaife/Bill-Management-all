@@ -56,8 +56,8 @@ const Bills = () => {
           <option value="gas">Gas</option>
           <option value="internet">Internet</option>
           <option value="water">Water</option>
-          <option value="credit card bill">Credit Card Bill</option>
-          <option value="tuition">Tuition</option>
+          {/* <option value="credit card bill">Credit Card Bill</option>
+          <option value="tuition">Tuition</option> */}
         </select>
       </div>
 
