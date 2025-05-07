@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Slider from "./Slider";
 import Policies from "../Policies/Policies";
 import Support from "../Support/Support";
+import Marquee from "../../components/Marquee";
 
 
 
@@ -45,7 +46,10 @@ const Home = () => {
       </div>
 
 
+      <div>
+        <Marquee text="🚨 Payment deadline extended! 🔔 New offers available! 💡"></Marquee>
       
+    </div> 
 
 
 

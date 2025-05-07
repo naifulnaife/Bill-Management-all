@@ -1,0 +1,28 @@
+.marqueeContainer {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: #fef9c3; /* soft yellow */
+    border-top: 2px solid #facc15; /* border style */
+    border-bottom: 2px solid #facc15;
+    padding: 10px 0;
+  }
+  
+  .marqueeText {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-left 15s linear infinite;
+    font-size: 1.5rem;
+    color: #b91c1c; /* deep red */
+    font-weight: bold;
+  }
+  
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  

@@ -10,64 +10,121 @@ const Slider = () => {
       <Swiper
         navigation={true}
         modules={[Navigation]}
-        className="mySwiper w-full max-w-full"
+        className="mySwiper"
       >
         <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/b5J8Y1xK/nesco-logo-png-seeklogo-382775.png"
-            alt="NESCO"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/sJsp8VB6/unnamed.jpg"
-            alt="Image 2"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/fdNxKJhW/unnamed.png"
-            alt="Image 3"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/BKrTb7Lj/1200x600wa.png"
-            alt="Image 4"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/RkSQ7xvn/titas-gas-transmission-and-distribution-company-ltd-600.png"
-            alt="Titas Gas"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/6RsVRzdN/hq720-2.jpg"
-            alt="Image 6"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/rGMSJ2RT/dpdc-logo.jpg"
-            alt="DPDC"
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <img
-            className="w-full max-h-60 object-contain mx-auto"
-            src="https://i.ibb.co.com/XrnSG64Y/banglalion.jpg"
-            alt="Banglalion"
-          />
-        </SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/b5J8Y1xK/nesco-logo-png-seeklogo-382775.png"
+      alt="NESCO"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">NESCO</h1>
+      <p>Reliable power distribution company.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/sJsp8VB6/unnamed.jpg"
+      alt="Image 2"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">WASA</h1>
+      <p>Clean water supply authority.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/fdNxKJhW/unnamed.png"
+      alt="Image 3"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">Desco</h1>
+      <p>Efficient energy distribution system.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/VYsqYQqz/2020-03-13-10-33-f03ab1ae32258b4e01723bd810c85a5b.png"
+      alt="Image 4"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">জালালাবাদ গ্যাস</h1>
+      <p>Serving best gas service in Bangladesh.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/RkSQ7xvn/titas-gas-transmission-and-distribution-company-ltd-600.png"
+      alt="Titas Gas"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">Titas Gas</h1>
+      <p>Leading gas distributor in Bangladesh.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/6RsVRzdN/hq720-2.jpg"
+      alt="Image 6"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">Link-3</h1>
+      <p>Providing best internet service.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="max-w-60 h-60"
+      src="https://i.ibb.co.com/Ndg9dXKH/unnamed-2.webp"
+      alt="DPDC"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">DPDC</h1>
+      <p>Powering Dhaka with innovation.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+<SwiperSlide>
+  <div className="flex gap-10 items-center px-30">
+    <img
+      className="w-60 h-60"
+      src="https://i.ibb.co.com/XrnSG64Y/banglalion.jpg"
+      alt="Banglalion"
+    />
+    <div className="ml-4">
+      <h1 className="text-xl font-semibold">Banglalion</h1>
+      <p>Fast and secure broadband network.</p>
+    </div>
+  </div>
+</SwiperSlide>
+
+
       </Swiper>
     </div>
   );
