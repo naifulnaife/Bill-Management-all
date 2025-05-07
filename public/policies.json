@@ -1,0 +1,46 @@
+[
+    {
+      "id": 1,
+      "policyNumber": "POL-001",
+      "description": "Your personal data is encrypted and securely stored."
+    },
+    {
+      "id": 2,
+      "policyNumber": "POL-002",
+      "description": "We do not save payment credentials on our servers."
+    },
+    {
+      "id": 3,
+      "policyNumber": "POL-003",
+      "description": "All transactions are handled by trusted gateways."
+    },
+    {
+      "id": 4,
+      "policyNumber": "POL-004",
+      "description": "We comply with national data protection laws."
+    },
+    {
+      "id": 5,
+      "policyNumber": "POL-005",
+      "description": "Cookies are used to enhance your experience."
+    },
+    {
+      "id": 6,
+      "policyNumber": "POL-006",
+      "description": "By using our services, you agree to our terms."
+    },
+    {
+      "id": 7,
+      "policyNumber": "POL-007",
+      "description": "Policy updates will be notified via email."
+    },
+    {
+        "id": 8,
+        "policyNumber": "POL-008",
+        "description": "Users must be 18 years or older to register."
+      }
+    
+    
+    
+  ]
+  

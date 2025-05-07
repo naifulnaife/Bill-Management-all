@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import { useAppContext } from "../context/AppContext";
 import { useContext } from "react";
 import { AuthContext } from "../provider/AuthProvider";
@@ -19,9 +19,9 @@ const Navbar = () => {
 
   return (
     <div className="navbar bg-base-100 shadow-sm px-4 md:px-10 lg:px-30">
-     
+      {/* Logo and Mobile Menu */}
       <div className="flex items-center gap-3">
-       
+        {/* Mobile Hamburger */}
         <div className="dropdown lg:hidden">
           <label tabIndex={0} className="btn btn-ghost btn-circle">
             <svg
@@ -43,29 +43,77 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52"
           >
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/bills">Bills</Link></li>
-            <li><Link to="/profile">My-Profile</Link></li>
+            <li>
+              <NavLink
+                to="/"
+                className={({ isActive }) =>
+                  isActive ? "text-blue-600 font-bold" : ""
+                }
+              >
+                Home
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
+                to="/bills"
+                className={({ isActive }) =>
+                  isActive ? "text-blue-600 font-bold" : ""
+                }
+              >
+                Bills
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
+                to="/profile"
+                className={({ isActive }) =>
+                  isActive ? "text-blue-600 font-bold" : ""
+                }
+              >
+                My-Profile
+              </NavLink>
+            </li>
           </ul>
         </div>
 
-       
+        {/* Logo */}
         <img
           src="https://i.ibb.co.com/5hvM8KRr/money.png"
           alt="logo"
           className="w-10 h-10"
         />
-        <h1 className="text-xl font-bold text-blue-700">BillPay</h1>
+        <h1 className="text-xl font-bold text-blue-700">Bill-Pay</h1>
       </div>
 
-     
+      {/* Center Nav Links (Visible on lg screens) */}
       <div className="hidden lg:flex flex-1 justify-center gap-10 items-center">
-        <Link to="/">Home</Link>
-        <Link to="/bills">Bills</Link>
-        <Link to="/profile">My-Profile</Link>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? "text-blue-600 font-bold" : ""
+          }
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/bills"
+          className={({ isActive }) =>
+            isActive ? "text-blue-600 font-bold" : ""
+          }
+        >
+          Bills
+        </NavLink>
+        <NavLink
+          to="/profile"
+          className={({ isActive }) =>
+            isActive ? "text-blue-600 font-bold" : ""
+          }
+        >
+          My-Profile
+        </NavLink>
       </div>
 
-     
+      {/* Right-side Auth Section */}
       <div className="ml-auto">
         {user ? (
           <div className="dropdown dropdown-end">
@@ -91,9 +139,9 @@ const Navbar = () => {
             </ul>
           </div>
         ) : (
-          <Link to="/login" className="btn btn-outline btn-primary">
+          <NavLink to="/login" className="btn btn-outline btn-primary">
             Login
-          </Link>
+          </NavLink>
         )}
       </div>
     </div>
