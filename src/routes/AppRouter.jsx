@@ -12,6 +12,8 @@ import PrivateRoute from "../components/PrivateRoute";
 import AuthLayout from "../layouts/AuthLayout";
 import BannerFront from "../pages/Home/BannerFront";
 import BannerSlider from "../pages/Home/BannerSlider";
+import Review from "../pages/Home/Review";
+import Hotline from "../pages/Home/Hotline";
 
 
 
@@ -35,13 +37,15 @@ const router = createBrowserRouter([
         path: "/banner",
         element:<BannerFront></BannerFront>,
       },
-      // {
-      //   path: "/blogs",
-        
-      //   loader:()=>fetch('/blogData.json'),
-      //   element: <PrivateRoute><Blog></Blog></PrivateRoute>,
-      //   // hydrateFallbackElement:<p className='text-center pt-50 text-5xl'>.....</p>
-      // },
+      {
+        path:"/review",
+        element:<Review></Review>
+      },
+      {
+        path:"/hotline",
+        element:<Hotline></Hotline>
+      },
+      
       {
         path: "/profile/update",
         element: <PrivateRoute><UpdateProfile /></PrivateRoute>,

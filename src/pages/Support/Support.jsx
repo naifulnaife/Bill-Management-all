@@ -13,7 +13,7 @@ const Support = () => {
   if (!info) return <p>Loading support info...</p>;
 
   return (
-    <div className="bg-white py-auto rounded shadow-sm text-center space-y-2 h-full px-2 flex flex-col justify-center items-center">
+    <div className="bg-base-300 py-auto rounded shadow-sm text-center space-y-2 h-full px-2 flex flex-col justify-center items-center">
       <h3 className="text-red-600 font-bold text-sm">{info.title}</h3>
       <p className="text-green-600 font-semibold text-sm">{info.subtitle}</p>
       <p className="text-3xl font-bold text-black">Call: {info.call}</p>

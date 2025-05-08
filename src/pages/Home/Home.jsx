@@ -4,6 +4,8 @@ import Policies from "../Policies/Policies";
 import Support from "../Support/Support";
 import Marquee from "../../components/Marquee";
 import BannerSlider from "./BannerSlider";
+import Review from "./Review";
+import Hotline from "./Hotline";
 
 
 
@@ -41,6 +43,19 @@ const Home = () => {
 </div>
 
 </div>
+
+
+<div className="grid grid-cols-12 gap-4">
+  <div className="col-span-12 lg:col-span-6">
+    <Hotline />
+  </div>
+
+  <div className="col-span-12 lg:col-span-6">
+    <Review />
+  </div>
+</div>
+
+
 
 
 

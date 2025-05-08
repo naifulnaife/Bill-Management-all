@@ -46,7 +46,14 @@ const BannerSlider = () => {
     
 
   </div>
-  <p className='text-center py-4 lg:py-7 lg:text-xl font-bold'>We are working in this industry for last 10 years with dignity. <br />Ensure to collaborate with all popular payment gateways to give a smooth, better and user friendly experience.  </p>
+  <p className='text-center py-2 lg:py-2 lg:text-xl font-bold'>We are working in this industry for last 10 years with dignity. <br />Ensure to collaborate with all popular payment gateways to give a smooth, better and user friendly experience.  </p>
+  <div className='text-center'>
+  <Link to="/bills">
+          <button className="btn mt-1 text-lg md:text-xl text-blue-800 rounded-xl px-6 py-2 bg-white hover:bg-gray-200 lg:mb-20">
+            Pay-Bill
+          </button>
+        </Link>
+  </div>
 </div>
      </SwiperSlide>
         
@@ -103,25 +110,7 @@ const BannerSlider = () => {
 </div>
     </SwiperSlide>
 
-    <SwiperSlide>
-      
-    </SwiperSlide>
-
-    <SwiperSlide>
-      
-    </SwiperSlide>
-
-    <SwiperSlide>
-      
-    </SwiperSlide>
-
-    <SwiperSlide>
-     
-    </SwiperSlide>
-
-    <SwiperSlide>
-      
-    </SwiperSlide>
+   
 
   </Swiper>
 </div>
