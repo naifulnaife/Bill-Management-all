@@ -3,8 +3,15 @@ import billData from "../../data/bills.json";
 import { useNavigate } from "react-router-dom";
 import { useAppContext } from "../../context/AppContext";
 
+
+
+
 const Bills = () => {
   const navigate = useNavigate();
+
+  
+
+
   const { paidBills } = useAppContext();
 
   const [filter, setFilter] = useState("all");
@@ -40,6 +47,8 @@ const Bills = () => {
 
   return (
     <div className="max-w-7xl mx-auto p-4 mb-20">
+      
+
     <div>
       <h2 className="text-4xl font-semibold mb-7 mt-10 text-white">Your Bills</h2>
     </div>

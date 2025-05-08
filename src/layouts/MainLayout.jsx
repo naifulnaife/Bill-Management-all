@@ -1,6 +1,7 @@
 import { Outlet, useNavigation } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import { ToastContainer } from "react-toastify";
 
 const MainLayout = () => {
 
@@ -14,6 +15,8 @@ const MainLayout = () => {
         {state=="loading"? <div className="min-h-screen flex justify-center items-center"><span className="loading loading-bars loading-xl"></span></div> : <Outlet />}
       </main>
       <Footer />
+      <ToastContainer />
+      
     </div>
   );
 };

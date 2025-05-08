@@ -10,7 +10,7 @@ const Navbar = () => {
   const handleLogout = () => {
     logOut()
       .then(() => {
-        alert("You logged out Successfully");
+        
       })
       .catch((error) => {
         console.log(error);

@@ -1,6 +1,8 @@
 import { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../provider/AuthProvider";
+import { toast, ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const Register = () => {
   const { createUser, updateUser, logOut } = useContext(AuthContext);
@@ -15,12 +17,6 @@ const Register = () => {
     const email = form.email.value;
     const password = form.password.value;
 
-    // if (password.length < 6) {
-    //   setPassError("Password must be at least 6 characters");
-    //   return;
-    // } else {
-    //   setPassError("");
-    // }
     if (password.length < 6) {
       setPassError("Password must be at least 6 characters");
       return;
@@ -33,7 +29,6 @@ const Register = () => {
     } else {
       setPassError("");
     }
-    
 
     createUser(email, password)
       .then((result) => {
@@ -42,8 +37,15 @@ const Register = () => {
         updateUser({ displayName: name, photoURL: photo })
           .then(() => {
             logOut();
-            alert("Registration successful! Please log in.");
-            navigate("/auth/login");
+            toast.success("Registration successful! Please log in.", {  // ✅ Success toast
+              position: "top-right",
+              autoClose: 2000,
+            });
+
+            
+            setTimeout(() => {
+              navigate("/auth/login");
+            }, 2000);
           })
           .catch((error) => {
             console.error("Profile update error:", error);
@@ -83,6 +85,7 @@ const Register = () => {
           </fieldset>
         </form>
       </div>
+      <ToastContainer />
     </div>
   );
 };
