@@ -18,9 +18,9 @@ const Bills = () => {
   useEffect(() => {
     setLoading(true);
     const timeout = setTimeout(() => {
-      setBills(billData); // simulate "fetching" JSON
+      setBills(billData);
       setLoading(false);
-    }, 500); // delay for loader effect
+    }, 100);
 
     return () => clearTimeout(timeout);
   }, []);
@@ -41,24 +41,53 @@ const Bills = () => {
   return (
     <div className="max-w-7xl mx-auto p-4 mb-20">
     <div>
-      <h2 className="text-4xl font-semibold mb-7 mt-10">Your Bills</h2>
+      <h2 className="text-4xl font-semibold mb-7 mt-10 text-white">Your Bills</h2>
     </div>
   
     {/* Dropdown filter */}
     <div className="mb-6">
-      <label htmlFor="billType" className="mr-2">Filter by Bill Type:</label>
-      <select
-        id="billType"
-        value={filter}
-        onChange={handleChange}
-        className="border px-2 py-1 rounded"
-      >
-        <option value="all">All</option>
-        <option value="electricity">Electricity</option>
-        <option value="gas">Gas</option>
-        <option value="internet">Internet</option>
-        <option value="water">Water</option>
-      </select>
+      <label htmlFor="billType" className="mr-2 text-white">Filter by Bill Type:</label>
+
+
+      
+      <div className="relative inline-block text-white">
+  <select
+    id="billType"
+    value={filter}
+    onChange={handleChange}
+    className="border border-white bg-transparent text-white px-4 py-2 pr-10 rounded appearance-none focus:outline-none focus:ring-0 focus:bg-transparent"
+    style={{
+      backgroundColor: "transparent",
+      WebkitAppearance: "none", // for Safari
+      MozAppearance: "none",    // for Firefox
+    }}
+  >
+    <option className="text-black bg-white" value="all">All</option>
+    <option className="text-black bg-white" value="electricity">Electricity</option>
+    <option className="text-black bg-white" value="gas">Gas</option>
+    <option className="text-black bg-white" value="internet">Internet</option>
+    <option className="text-black bg-white" value="water">Water</option>
+  </select>
+
+  {/* Custom dropdown arrow */}
+  <div className="pointer-events-none absolute inset-y-0 right-2 flex items-center">
+    <svg
+      className="w-4 h-4 text-white"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      viewBox="0 0 24 24"
+    >
+      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+    </svg>
+  </div>
+</div>
+
+
+
+
+
+
     </div>
   
     <div className="grid gap-4">

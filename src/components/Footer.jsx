@@ -3,7 +3,7 @@ import { FaFacebook, FaYoutube, FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
   return (
-    <footer className="p-10 bg-base-200 text-base-content py-30">
+    <footer className="p-10 bg-base-300 text-base-content lg:py-20">
       {/* Logo Section */}
       <div className="flex gap-2 items-center justify-center py-3">
         <img

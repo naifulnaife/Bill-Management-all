@@ -21,16 +21,16 @@ const Profile = () => {
   return (
  <div className="p-5">
 
-<div className="max-w-md mx-auto mt-20 mb-10 p-6 lg:p-20 border rounded-xl shadow bg-white">
-      <h2 className="text-2xl font-semibold mb-4 text-center lg:text-4xl lg:mb-15">My Profile</h2>
-      <div className="flex flex-col items-center gap-4">
+<div className="max-w-lg mx-auto mt-20 mb-20 p-6 lg:p-20 border rounded-xl shadow bg-base-300">
+      <h2 className="text-2xl font-semibold mb-4 text-center lg:text-5xl lg:mb-15">My Profile</h2>
+      <div className="flex flex-col items-center lg:gap-2">
         <img
           src={photo}
           alt="Profile"
           className="rounded-full w-24 h-24 object-cover border-2 border-gray-300"
         />
-        <p className="text-lg lg:text-3xl font-bold py-2"> {name}</p>
-        <p className="text-lg lg:text-3xl font-bold"> {email}</p>
+        <p className="text-lg lg:text-3xl font-bold text-center p-2 lg:px-5"> {name}</p>
+        <p className="text-sm lg:text-xl font-bold text-center p-2 lg:px-5"> {email}</p>
         
         <button
           onClick={() => navigate("/profile/update")}

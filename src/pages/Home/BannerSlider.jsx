@@ -18,8 +18,63 @@ const BannerSlider = () => {
 
 
     <SwiperSlide>
-    <div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-10 lg:px-30 lg:py-10 lg:h-140">
+   
+<div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-10 lg:px-30 lg:py-10 lg:h-160">
+  <div className="flex items-center lg:flex-row justify-center gap-5">
+
+
+  <div className="w-40 h-40 lg:w-150 lg:h-110">
+        <img
+          className="w-full h-full object-cover  rounded-xl"
+          src="https://i.ibb.co.com/hxx8JFPH/wire-transfer-young-man-using-his-smartphone-laptop-banking-transaction-some-payments.jpg"
+          alt="Bill Paid"
+        />
+      </div>
+
+
+
+
+    {/* Text Content */}
+    <div className="w-40 h-40 lg:w-150 lg:h-110">
+        <img
+          className="w-full h-full object-cover  rounded-xl"
+          src="https://i.ibb.co.com/3Y5qPKc5/payment-goods-by-credit-card-via-smartphone.jpg"
+          alt="Bill Paid"
+        />
+      </div>
+
+    
+
+  </div>
+  <p className='text-center py-4 lg:py-7 lg:text-xl font-bold'>We are working in this industry for last 10 years with dignity. <br />Ensure to collaborate with all popular payment gateways to give a smooth, better and user friendly experience.  </p>
+</div>
+     </SwiperSlide>
+        
+    <SwiperSlide>
+    <div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-10 lg:px-30 lg:py-10 lg:h-160">
   <div className="flex flex-col-reverse items-center lg:flex-row justify-between gap-10">
+
+
+  <div className="flex flex-wrap justify-center gap-5">
+      <div className="w-40 h-40 lg:w-60 lg:h-60">
+        <img
+          className="w-full h-full object-cover rounded-full"
+          src="https://i.ibb.co.com/XZW0YJ7K/invoice-bill-paid-payment-financial-account-concept.jpg"
+          alt="Bill Paid"
+        />
+      </div>
+      <div className="w-40 h-40 lg:w-60 lg:h-60">
+        <img
+          className="w-full h-full object-cover rounded-full"
+          src="https://i.ibb.co.com/RGfW2QcP/3d-render-hand-holding-transaction-receipt-bill.jpg"
+          alt="Receipt"
+        />
+      </div>
+    </div>
+
+
+
+
     {/* Text Content */}
     <div className="max-w-xl md:text-center lg:text-left">
       <div className="space-y-2">
@@ -39,30 +94,13 @@ const BannerSlider = () => {
       </div>
     </div>
 
-    {/* Images */}
-    <div className="flex flex-wrap justify-center gap-5">
-      <div className="w-40 h-40 lg:w-60 lg:h-60">
-        <img
-          className="w-full h-full object-cover rounded-full"
-          src="https://i.ibb.co.com/XZW0YJ7K/invoice-bill-paid-payment-financial-account-concept.jpg"
-          alt="Bill Paid"
-        />
-      </div>
-      <div className="w-40 h-40 lg:w-60 lg:h-60">
-        <img
-          className="w-full h-full object-cover rounded-full"
-          src="https://i.ibb.co.com/RGfW2QcP/3d-render-hand-holding-transaction-receipt-bill.jpg"
-          alt="Receipt"
-        />
-      </div>
-    </div>
+    
+    
+
+
+
   </div>
 </div>
-
-    </SwiperSlide>
-
-    <SwiperSlide>
-      
     </SwiperSlide>
 
     <SwiperSlide>

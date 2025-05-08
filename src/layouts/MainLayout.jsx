@@ -7,7 +7,7 @@ const MainLayout = () => {
   const {state} = useNavigation();
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-200">
+    <div className="min-h-screen flex flex-col bg-gradient-to-r from-[#0f4c81] to-[#00bcd4]">
       <Navbar />
       
       <main className="flex-grow">

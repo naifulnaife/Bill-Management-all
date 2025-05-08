@@ -19,7 +19,7 @@ const BillDetails = () => {
         setBill(found);
       }
       setLoading(false);
-    }, 500);
+    }, 100);
 
     return () => clearTimeout(timeout);
   }, [id]);
@@ -55,7 +55,7 @@ const BillDetails = () => {
   }
 
   return (
-    <div className="max-w-5xl mx-auto lg:mt-10 grid grid-cols-1 lg:mb-10 md:grid-cols-2 gap-6 bg-white p-6 lg:p-10 shadow lg:rounded-xl">
+    <div className="max-w-5xl mx-auto lg:mt-20 grid grid-cols-1 lg:mb-20 md:grid-cols-2 gap-6 bg-white p-6 lg:p-10 shadow lg:rounded-xl">
       
       <div className="relative flex justify-center items-center border rounded-xl p-7 lg:p-15">
         <img src={bill.org_icon}
@@ -91,7 +91,7 @@ const BillDetails = () => {
         ) : (
           <button
             onClick={handlePay}
-            className="mt-4 bg-blue-800 hover:bg-blue-600 text-white px-6 py-2 rounded shadow"
+            className="mt-4 bg-blue-800 hover:bg-blue-600 text-white px-6 py-2 rounded shadow lg:w-50"
           >
             Pay Bill
           </button>

@@ -18,7 +18,7 @@ const Navbar = () => {
   };
 
   return (
-    <div className="navbar bg-base-100 shadow-sm px-4 md:px-10 lg:px-30">
+    <div className="navbar bg-base-300 shadow-sm px-4 md:px-10 lg:px-30">
       {/* Logo and Mobile Menu */}
       <div className="flex items-center gap-3">
         {/* Mobile Hamburger */}
