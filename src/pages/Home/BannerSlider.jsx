@@ -34,7 +34,7 @@ const BannerSlider = () => {
 
 
 
-    {/* Text Content */}
+   
     <div className="w-40 h-40 lg:w-150 lg:h-110">
         <img
           className="w-full h-full object-cover  rounded-xl"
@@ -46,7 +46,7 @@ const BannerSlider = () => {
     
 
   </div>
-  <p className='text-center py-2 lg:py-2 lg:text-xl font-bold'>We are working in this industry for last 10 years with dignity. <br />Ensure to collaborate with all popular payment gateways to give a smooth, better and user friendly experience.  </p>
+  <p className='text-center py-2 lg:py-2 lg:text-xl my-15 lg:my-1 font-bold'>We are working in this industry for last 10 years with dignity. <br />Ensure to collaborate with all popular payment gateways to give a smooth, better and user friendly experience.  </p>
   <div className='text-center'>
   <Link to="/bills">
           <button className="btn mt-1 text-lg md:text-xl text-blue-800 rounded-xl px-6 py-2 bg-white hover:bg-gray-200 lg:mb-20">
@@ -58,7 +58,7 @@ const BannerSlider = () => {
      </SwiperSlide>
         
     <SwiperSlide>
-    <div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-10 lg:px-30 lg:py-10 lg:h-160">
+    <div className="bg-gradient-to-r from-[#0f4c81] to-[#00bcd4] text-white px-6 py-5 lg:px-30 lg:py-10 lg:h-160">
   <div className="flex flex-col-reverse items-center lg:flex-row justify-between gap-10">
 
 
@@ -82,7 +82,7 @@ const BannerSlider = () => {
 
 
 
-    {/* Text Content */}
+    
     <div className="max-w-xl md:text-center lg:text-left">
       <div className="space-y-2">
         <ul className="list-disc pl-5 lg:text-2xl space-y-2 mt-20 text-left">
@@ -93,11 +93,13 @@ const BannerSlider = () => {
           <li><h1>Reliable payment gateways for smooth payment</h1></li>
           <li><h1>24/7 customer service</h1></li>
         </ul>
+        <div className='text-center lg:py-7'>
         <Link to="/bills">
           <button className="btn mt-5 text-lg md:text-xl text-blue-800 rounded-xl px-6 py-3 bg-white hover:bg-gray-200 lg:mb-20">
             Pay-Bill
           </button>
         </Link>
+        </div>
       </div>
     </div>
 

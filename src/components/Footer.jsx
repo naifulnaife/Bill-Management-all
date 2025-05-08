@@ -4,7 +4,7 @@ import { FaFacebook, FaYoutube, FaXTwitter } from "react-icons/fa6";
 const Footer = () => {
   return (
     <footer className="p-10 bg-base-300 text-base-content lg:py-20">
-      {/* Logo Section */}
+      
       <div className="flex gap-2 items-center justify-center py-3">
         <img
           src="https://i.ibb.co.com/5hvM8KRr/money.png"
@@ -14,7 +14,7 @@ const Footer = () => {
         <h1 className="text-xl font-bold text-blue-700">Bill-Pay</h1>
       </div>
 
-      {/* Navigation Links */}
+      
       <div className="flex flex-1 justify-center gap-10 items-center mb-5">
         <NavLink
           to="/"
@@ -42,7 +42,7 @@ const Footer = () => {
         </NavLink>
       </div>
 
-      {/* Social Icons */}
+      
       <div className="flex justify-center gap-6 text-2xl">
         <a
           href="https://www.facebook.com/naiful.naife"

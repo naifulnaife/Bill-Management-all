@@ -13,7 +13,7 @@ import Hotline from "./Hotline";
 
 const Home = () => {
   return (
-    <div className="mb-20">
+    <div className="mb-1">
       
       <BannerSlider></BannerSlider>
 
@@ -25,7 +25,7 @@ const Home = () => {
 
 
  
-<div className="grid grid-cols-12 gap-4">
+<div className="grid grid-cols-12">
 
 
 <div className="col-span-12 md:col-span-3 lg:col-span-3 bg-gray-100">
@@ -45,7 +45,7 @@ const Home = () => {
 </div>
 
 
-<div className="grid grid-cols-12 gap-4">
+<div className="grid grid-cols-12 gap-1">
   <div className="col-span-12 lg:col-span-6">
     <Hotline />
   </div>
