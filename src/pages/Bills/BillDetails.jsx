@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 const BillDetails = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const { balance, payBill, paidBills } = useAppContext();
+  const { payBill, paidBills } = useAppContext();
 
   const [bill, setBill] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -55,26 +55,49 @@ const BillDetails = () => {
   }
 
   return (
-    <div className="max-w-4xl mx-auto mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 bg-white p-6 shadow rounded">
-      <div className="flex flex-col items-center">
-        <img src={bill.icon} alt={bill.bill_type} className="h-28 w-28 mb-4" />
-        <p className="capitalize text-gray-500 mt-2">{bill.bill_type}</p>
+    <div className="max-w-5xl mx-auto lg:mt-10 grid grid-cols-1 lg:mb-10 md:grid-cols-2 gap-6 bg-white p-6 lg:p-10 shadow lg:rounded-xl">
+      
+      <div className="relative flex justify-center items-center border rounded-xl p-7 lg:p-15">
+        <img src={bill.org_icon}
+          alt={bill.organization}
+          className="lg:h-80 w-auto object-contain"
+        />
+        <img
+          src={bill.icon}
+          alt={bill.bill_type}
+          className="h-12 w-12 absolute bottom-2 right-2 bg-white rounded p-1 shadow"
+        />
       </div>
-      <div>
-        <h2 className="text-2xl font-semibold">{bill.organization}</h2>
-        <p className="text-gray-600 mt-1">Amount: <strong>{bill.amount} BDT</strong></p>
-        <p className="text-gray-600 mt-1">Due Date: {new Date(bill["due-date"]).toLocaleDateString()}</p>
-        <p className="text-gray-600 mt-1">Your Balance: {balance} BDT</p>
+
+      <div className="flex flex-col justify-center">
+        <h2 className="text-xl font-bold">{bill.organization}</h2>
+        <p className="italic text-gray-500">{bill.bill_type.charAt(0).toUpperCase() + bill.bill_type.slice(1)} Bill</p>
+
+        <p className="mt-2 text-gray-800">
+          <strong>Amount:</strong> {bill.amount} BDT
+        </p>
+        <p className="text-gray-800">
+          <strong>Due Date:</strong>{" "}
+          {new Date(bill["due_date"]).toLocaleDateString("en-GB", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric",
+          })}
+        </p>
+        
+
         {paidBills.includes(bill.id) ? (
-          <p className="text-green-600 mt-4">✅ Already Paid</p>
+          <p className="text-green-600 font-medium mt-4">✅ Already Paid</p>
         ) : (
           <button
             onClick={handlePay}
-            className="mt-4 px-4 py-2 bg-blue-800 text-white rounded"
+            className="mt-4 bg-blue-800 hover:bg-blue-600 text-white px-6 py-2 rounded shadow"
           >
             Pay Bill
           </button>
         )}
+
+        
       </div>
     </div>
   );

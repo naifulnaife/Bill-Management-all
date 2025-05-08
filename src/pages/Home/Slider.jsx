@@ -180,7 +180,7 @@ const Slider = () => {
           alt="Jalalabad Gas"
         />
         <div>
-          <h1 className="text-xl font-semibold">জালালাবাদ গ্যাস</h1>
+          <h1 className="text-xl font-semibold">Jalalabad Gas</h1>
           <p>Serving best gas service in Bangladesh.</p>
         </div>
       </div>
