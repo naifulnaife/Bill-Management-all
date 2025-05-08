@@ -15,12 +15,25 @@ const Register = () => {
     const email = form.email.value;
     const password = form.password.value;
 
+    // if (password.length < 6) {
+    //   setPassError("Password must be at least 6 characters");
+    //   return;
+    // } else {
+    //   setPassError("");
+    // }
     if (password.length < 6) {
       setPassError("Password must be at least 6 characters");
+      return;
+    } else if (!/[A-Z]/.test(password)) {
+      setPassError("Password must include at least one uppercase letter");
+      return;
+    } else if (!/[a-z]/.test(password)) {
+      setPassError("Password must include at least one lowercase letter");
       return;
     } else {
       setPassError("");
     }
+    
 
     createUser(email, password)
       .then((result) => {

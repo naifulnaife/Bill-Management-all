@@ -10,6 +10,9 @@ import Register from "../pages/Auth/Register";
 import NotFound from "../pages/NotFound";
 import PrivateRoute from "../components/PrivateRoute";
 import AuthLayout from "../layouts/AuthLayout";
+import BannerFront from "../pages/Home/BannerFront";
+import BannerSlider from "../pages/Home/BannerSlider";
+
 
 
 const router = createBrowserRouter([
@@ -23,6 +26,14 @@ const router = createBrowserRouter([
       {
         path: "/profile",
         element: <PrivateRoute><Profile /></PrivateRoute>,
+      },
+      {
+        path:"/bannerSlider",
+        element:<BannerSlider></BannerSlider>
+      },
+      {
+        path: "/banner",
+        element:<BannerFront></BannerFront>,
       },
       // {
       //   path: "/blogs",
